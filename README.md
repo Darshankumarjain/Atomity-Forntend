@@ -1,3 +1,4 @@
+
 # Atomity Cloud Optimization – Frontend Challenge
 
 ## Overview
@@ -118,3 +119,6 @@ npm run build
 ## Notes
 
 The focus of this implementation was to keep the code simple, readable, and component-based while adding smooth animations and a responsive layout.
+=======
+# Atomity-Forntend
+>>>>>>> 2ba0290b1da5d22be74bd234e4182122b60e7e76
